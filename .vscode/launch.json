@@ -8,7 +8,13 @@
       "type": "node",
       "request": "launch",
       "name": "Launch",
-      "program": "${workspaceFolder}\\dist\\src\\2019\\Day6\\index-1"
+      "program": "${workspaceFolder}/src/index.ts",
+      "args": ["4:2", "test-2"],
+      "runtimeExecutable": "/Users/tsterne/.nvm/versions/node/v24.18.0/bin/node",
+      "runtimeArgs": ["-r", "ts-node/register"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen"
     }
   ]
 }
